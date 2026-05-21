@@ -1,0 +1,13 @@
+{
+  "ExpandedNodes": [
+    "",
+    "\\Background",
+    "\\Enemy",
+    "\\Health",
+    "\\Player",
+    "\\Rooms",
+    "\\Tarp"
+  ],
+  "SelectedNode": "\\Player\\PlayerAttack.cs",
+  "PreviewInSolutionExplorer": false
+}
